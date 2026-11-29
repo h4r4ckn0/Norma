@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/permission"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/h4r4ckn0/norma/llm"
+	"github.com/h4r4ckn0/norma/permission"
+	"github.com/h4r4ckn0/norma/tool"
 )
 
 // On hitting MaxTurns with a Settlement configured, the loop injects the wrap-up

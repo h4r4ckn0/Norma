@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/noa"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/h4r4ckn0/norma/noa"
+	"github.com/h4r4ckn0/norma/tool"
 )
 
 func deadRanges(refs ...[2]string) []noa.CompressRange {

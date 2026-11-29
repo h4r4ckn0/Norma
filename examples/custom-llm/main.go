@@ -10,11 +10,11 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/Autumn-27/norma/agentcore"
-	"github.com/Autumn-27/norma/harness"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/permission"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/h4r4ckn0/norma/agentcore"
+	"github.com/h4r4ckn0/norma/harness"
+	"github.com/h4r4ckn0/norma/llm"
+	"github.com/h4r4ckn0/norma/permission"
+	"github.com/h4r4ckn0/norma/tool"
 )
 
 func newProvider() (llm.Provider, string) {

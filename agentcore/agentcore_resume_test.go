@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/transcript"
+	"github.com/h4r4ckn0/norma/llm"
+	"github.com/h4r4ckn0/norma/transcript"
 )
 
 func TestCleanResumedDropsOrphansEmptySignatureAndPreservesAskOperatorResume(t *testing.T) {

@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/llm"
+	"github.com/h4r4ckn0/norma/llm"
 )
 
 // captureProvider records each request and yields a scripted reply, optionally

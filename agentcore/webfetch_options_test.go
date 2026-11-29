@@ -10,7 +10,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/Autumn-27/norma/tool"
+	"github.com/h4r4ckn0/norma/tool"
 )
 
 // The WebFetch* options reach the WebFetch tool built by NewSession.

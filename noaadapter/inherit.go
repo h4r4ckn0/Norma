@@ -3,7 +3,7 @@ package noaadapter
 import (
 	"path/filepath"
 
-	"github.com/Autumn-27/norma/noa"
+	"github.com/h4r4ckn0/norma/noa"
 )
 
 // maxInheritDepth bounds the walk up the parent chain. Deep enough for any real
